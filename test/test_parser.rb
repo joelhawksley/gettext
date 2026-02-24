@@ -275,7 +275,7 @@ class TestGetTextParser < Test::Unit::TestCase
       @ary = GetText::ErubiParser.parse(path)
 
       assert_target("Hello", ["#{path}:11"])
-      assert_target("World", ["#{path}:14"]) # Detected with Erubi
+      assert_target("World", ["#{path}:15"]) # Detected with Erubi
     end
   end
 
